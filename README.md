@@ -6,7 +6,9 @@
 ---
 
 #### Technology Used
-- BASH SCRIPTING
-- freeDesktop Extension[.Desktop]       
+- PY SCRIPTING
+- freeDesktop Extension[.Desktop]
+- requests
+- BeautifulSoup       
 
 
