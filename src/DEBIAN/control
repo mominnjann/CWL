@@ -1,0 +1,10 @@
+Package: cwl
+Version: 1.0.0
+Section: net
+Priority: optional
+Architecture: all
+Depends: python3, xdg-utils
+Maintainer: Momin Jan <mominjan2025@gmail.com>
+Description: Command-Line Web Launcher
+    CWL allows users to create and manage website
+    shortcuts directly from their Linux desktop.
