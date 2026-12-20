@@ -48,7 +48,7 @@ def create_app(app_name=None, website_url=None):
         except Exception as e:
             print(f"Could not download icon ({e}). Creating shortcut without an icon. ")
 
-    # Poulating .Desktop Extension using configparser
+    # Poulating .desktop Extension using configparser
 
     config = configparser.ConfigParser(interpolation=None)
     config.optionxform = str
@@ -57,7 +57,9 @@ def create_app(app_name=None, website_url=None):
             'Version' : '1.0',
             'Type' : 'Application',
             'Name' : app_name if app_name else "Web App",
-            'Exec' : f"xdg-open {website_url}",
+            'Exec' : f"firefox --new-window {website_url}",
+            'StartupNotify' : 'true',
+            'Categories' : 'Network;WebBrowser;',
             'Terminal' : 'false',
         }
     if saved_icon_path:
