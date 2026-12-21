@@ -44,14 +44,18 @@ Version: ${VERSION}
 Section: net
 Priority: optional
 Architecture: ${ARCH}
-Depends: python3, xdg-utils
+Depends: python3
 Maintainer: Momin Jan <mominjan2025@gmail.com>
 Description: Command-Line Web Launcher
- CWL creates and manages website shortcuts
- directly from the Linux desktop.
+ CWL creates and manages standalone web applications
+ using Chromium browser app mode.
+ .
+ Features include dedicated browser profiles,
+ persistent login sessions and desktop integration.
 EOF
 
 # Building Package
+
 OUTPUT="$PROJECT_DIR/${PACKAGE}_${VERSION}_${ARCH}.deb"
 
 dpkg-deb --root-owner-group --build "$PKG_DIR" "$OUTPUT"
@@ -59,7 +63,7 @@ dpkg-deb --root-owner-group --build "$PKG_DIR" "$OUTPUT"
 echo ""
 echo "CWL Package successfully created!"
 
-#Installing Package
+# Installing Package
 
 echo "Installing CWL...."
 
