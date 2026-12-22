@@ -74,6 +74,15 @@ cwl delete Google
 | OS | Linux |
 | Browser | Chrome |
 
+## 💻 Compatibility
+
+- **Debian-based:** Debian, Ubuntu, Mint, Kali, Pop!_OS.
+- **Arch-based:** Arch, Manjaro, EndeavourOS.
+- **Fedora-based:** Fedora, Nobara.
+- **openSUSE:** Tumbleweed, Leap.
+
+**Note:** `.deb` installer is currently supported on Debian-based distributions.
+
 ## 📝 Task List
 
 * ✅ CLI Support
